@@ -13,3 +13,5 @@ Changes to every model: rotated, scaled and re-centred to the game's units; pain
 CC-BY-4.0 models need this credit wherever the game is shared.
 
 - "FREE 1950s Car Variety Pack" (https://sketchfab.com/3d-models/free-1950s-car-variety-pack-067c3ca92ac0489daadc39ba8b208795) by Libau Media (https://sketchfab.com/robinmikart), licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Used for: vette53, police49.
+
+Car models are packed for the web with Google's Draco, and unpacked in the browser with its decoder (Apache License 2.0, https://github.com/google/draco).

@@ -1,6 +1,6 @@
 # Credits for third-party assets
 
-Car models downloaded from Sketchfab (all but the '46 Ford, `sedan49.glb`, which is our own work).
+Car models downloaded from Sketchfab (all but the '46 Ford, `sedan49.glb`, and the '50 Buick, `buick50.glb`, which are our own work).
 Changes to every model: rotated, scaled and re-centred to the game's units; paint, glass, chrome, tyre and tail-light materials replaced; dense meshes simplified.
 
 - `cars/fast64.glb`: "Chevrolet Corvette (C2) 1963" (https://sketchfab.com/3d-models/chevrolet-corvette-c2-1963-e087bd34f95840aa8afc006b48b147bc) by jpo1703 (https://sketchfab.com/jpo1703), licence CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
@@ -12,4 +12,4 @@ Changes to every model: rotated, scaled and re-centred to the game's units; pain
 
 CC-BY-4.0 models need this credit wherever the game is shared.
 
-- "FREE 1950s Car Variety Pack" (https://sketchfab.com/3d-models/free-1950s-car-variety-pack-067c3ca92ac0489daadc39ba8b208795) by Libau Media (https://sketchfab.com/robinmikart), licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Used for: vette53, buick50, police49.
+- "FREE 1950s Car Variety Pack" (https://sketchfab.com/3d-models/free-1950s-car-variety-pack-067c3ca92ac0489daadc39ba8b208795) by Libau Media (https://sketchfab.com/robinmikart), licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Used for: vette53, police49.

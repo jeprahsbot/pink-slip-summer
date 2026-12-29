@@ -1,9 +1,8 @@
 # Credits for third-party assets
 
-Car models downloaded from Sketchfab (all but the '46 Ford, `sedan49.glb`, the '50 Buick, `buick50.glb`, the '49 Mercuries, `sled49.glb` and `coupe49m.glb`, the '48 Tucker, `torpedo48.glb`, the '63 Sting Ray, `fast64.glb`, and the '63 Galaxie, `mid65.glb`, which are our own work).
+Car models downloaded from Sketchfab (all but the '46 Ford, `sedan49.glb`, the '50 Buick, `buick50.glb`, the '49 Mercuries, `sled49.glb` and `coupe49m.glb`, the '48 Tucker, `torpedo48.glb`, the '63 Sting Ray, `fast64.glb`, the '63 Galaxie, `mid65.glb`, and the '56 Nomad, `nomad56.glb`, which are our own work).
 Changes to every model: rotated, scaled and re-centred to the game's units; paint, glass, chrome, tyre and tail-light materials replaced; dense meshes simplified.
 
-- `cars/nomad56.glb`: "1956 - Chevrolet Bel Air Nomad" (https://sketchfab.com/3d-models/1956-chevrolet-bel-air-nomad-efd82e3b0a5e415a921853c88e2a18ab) by Free Vehicle Archive (https://sketchfab.com/free-vehicle-archive), licence CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
 
 CC-BY-4.0 models need this credit wherever the game is shared.
 
